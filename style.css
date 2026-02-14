@@ -1,0 +1,289 @@
+.card {
+    background: linear-gradient(145deg, #ffccd5, #ffb3c1);
+    border-radius: 35px;
+    padding: 60px;
+    width: 950px;
+    max-width: 95%;
+    box-shadow: 0 25px 60px rgba(255, 105, 135, 0.35);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.card h1 {
+    color: #7a1c2e;
+    font-size: 44px;
+}
+
+.card p {
+    color: #5c1a25;
+    font-size: 18px;
+}
+
+video {
+    margin-top: 20px;
+    margin-bottom: 16px;
+}
+h1 {
+    margin-bottom: 20px;
+    font-size: 42px;
+    color: #7a0c2e;
+}
+p{
+    margin-bottom: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+
+button {
+    padding: 14px 28px;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #ff6f91, #ff4d6d);
+    color: white;
+    box-shadow: 0 10px 25px rgba(255, 77, 109, 0.4);
+    transition: all 0.3s ease;
+}
+
+body {
+    background: linear-gradient(135deg, #fff0f3, #ffe0ea);
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 15px 35px rgba(255, 77, 109, 0.6);
+}
+a {
+    text-decoration: none;
+}
+
+/* ===== GIFT PAGE ONLY STYLES ===== */
+
+.gifts-page .gift-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.gifts-page .gift-box {
+    background: linear-gradient(145deg, #fff5f7, #ffe5ec);
+    padding: 24px;
+    border-radius: 28px;
+    width: 220px;
+    text-align: center;
+    transition: all 0.35s ease;
+}
+
+
+.gifts-page .gift-box img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.gifts-page .gift-box p {
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 16px;
+    color: black;
+}
+
+.gifts-page .gift-box:hover {
+    background-color: white;
+    transform: scale(1.08);
+    box-shadow: 0 15px 35px rgba(255, 50, 100, 0.4);
+}
+
+.letter-box {
+    margin-top: 30px;
+}
+
+
+.letter-box img {
+    width: 700px;        /* bigger */
+    max-width: 95%;
+    border-radius: 25px;
+    box-shadow: 0 35px 80px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.letter-box {
+    margin: 50px 0;
+}
+
+.letter-wrapper {
+    padding: 25px;
+    border-radius: 35px;
+    background: linear-gradient(145deg, #ffe5ec, #ffd6e0);
+    box-shadow: 0 30px 70px rgba(157, 2, 8, 0.25);
+    display: inline-block;
+}
+
+.letter-wrapper img {
+    width: 720px;
+    max-width: 95%;
+    border-radius: 25px;
+    box-shadow: 0 35px 80px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.letter-wrapper:hover img {
+    transform: scale(1.02);
+}
+
+.heart-container {
+    margin: 40px 0;
+}
+
+#heart {
+    font-size: 60px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+#heart:hover {
+    transform: scale(1.1);
+}
+
+/* Message fade */
+#love-message {
+    font-size: 22px;
+    margin-top: 25px;
+    color: #7a1c2e;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+/* Background glow */
+.burst-bg {
+    background: linear-gradient(135deg, #ffe0e9, #ffc2d1);
+    transition: background 0.8s ease;
+}
+
+/* Shake effect */
+.shake {
+    animation: shake 0.5s ease;
+}
+
+@keyframes shake {
+    0% { transform: scale(1); }
+    25% { transform: scale(1.1); }
+    50% { transform: scale(0.95); }
+    75% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Floating hearts */
+.floating-heart {
+    position: fixed;
+    bottom: -20px;
+    font-size: 24px;
+    animation: floatUp linear forwards;
+    pointer-events: none;
+    z-index: 999;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
+
+/* ===== SONG PAGE ===== */
+
+.song-page .card {
+    width: 700px;
+    max-width: 95%;
+    animation: fadeIn 1s ease;
+}
+
+.subtitle {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #8b1e3f;
+}
+
+.qr-wrapper img {
+    width: 300px;
+    margin-top: 25px;
+    border-radius: 20px;
+    box-shadow: 0 25px 60px rgba(122, 28, 46, 0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.qr-wrapper img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 35px 80px rgba(122, 28, 46, 0.45);
+}
+
+.soft-note {
+    margin-top: 15px;
+    font-style: italic;
+    color: #7a1c2e;
+}
+
+/* Romantic Button */
+
+.romantic-btn {
+    background: linear-gradient(135deg, #ff6b81, #c9184a);
+    color: white;
+    box-shadow: 0 10px 25px rgba(201, 24, 74, 0.4);
+}
+
+.romantic-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 15px 35px rgba(201, 24, 74, 0.6);
+}
+
+/* Fade In */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Floating Hearts */
+
+.floating-hearts::before {
+    content: "💗 💕 💖 💘 💞";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    font-size: 24px;
+    animation: floatHearts 15s linear infinite;
+    pointer-events: none;
+    opacity: 0.3;
+}
+
+@keyframes floatHearts {
+    0% {
+        transform: translateY(100vh);
+    }
+    100% {
+        transform: translateY(-10vh);
+    }
+}
